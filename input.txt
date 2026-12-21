@@ -1,0 +1,6 @@
+﻿09:00 print1 120 0
+09:05 print1 120 2
+09:20 print2 50 1
+09:40 print1 200 0
+bad_line
+exit
